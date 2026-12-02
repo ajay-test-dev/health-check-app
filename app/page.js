@@ -25,7 +25,7 @@ export default function Home() {
         }}
       >
         <h1 style={{ marginTop: 0 }}>
-          <span style={{ color: '#22c55e' }}>●</span> App chal raha hai
+          <span style={{ color: '#22c55e' }}>●</span> App chal raha hai. Aur git push hone pr Auto Build bhi ho rha hai.
         </h1>
         <p style={{ color: '#94a3b8' }}>
           Ye page Jenkins pipeline se Docker container mein deploy hua hai.
